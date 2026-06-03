@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ECONOMY MVP
 
 ## Descripción
@@ -17,3 +18,57 @@ Muchas personas no tienen control sobre sus finanzas y desconocen cómo administ
 ## Propuesta de valor
 
 Brindar herramientas simples para mejorar la toma de decisiones financieras.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
